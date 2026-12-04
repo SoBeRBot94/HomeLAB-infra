@@ -5,14 +5,14 @@ locals {
 resource "proxmox_network_linux_bridge" "lab" {
   node_name           = "pve1"
   name                = "vmbr1"
-  comment             = "Draugr OPNsense network"
+  comment             = "Gjallarbru OPNsense network"
 }
 
 resource "proxmox_virtual_environment_vm" "opnsense" {
   name                = "opnsense.homelab.local"
   node_name           = "pve1"
   vm_id               = 1201
-  description         = "Draugr OPNsense router"
+  description         = "Gjallarbru OPNsense router"
   tags                = ["plane-control", "service-thesis", "tier-temp"]
   on_boot             = true
   bios                = "seabios"

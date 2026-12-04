@@ -5,7 +5,7 @@ module "ha-proxy" {
   template_id         = 3000
   vm_id               = 3002
   name                = "haproxy.homelab.local"
-  description         = "Displacable Draugr ha-proxy node"
+  description         = "Displacable Gjallarbru ha-proxy node"
   tags                = ["plane-control", "service-thesis", "tier-temp"]
 
   cpu_cores           = 1
