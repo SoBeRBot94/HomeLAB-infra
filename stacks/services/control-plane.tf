@@ -4,7 +4,7 @@ module "control-plane" {
   name                = "cp.homelab.local"
   node_name           = "pve1"
   vm_id               = 1501 
-  description         = "Draugr control plane node"
+  description         = "Gjallarbru control plane node"
   tags                = ["plane-control", "service-thesis", "tier-temp"]
   
   cpu_cores           = 4
